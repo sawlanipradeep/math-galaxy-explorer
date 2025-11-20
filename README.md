@@ -137,7 +137,7 @@ This project is created for educational purposes.
 
 ## Development Tools
 
-This project was developed using [**Antigravity IDE**](https://antigravity.dev) with AI assistance from:
+This project was developed using [**Antigravity IDE**](https://antigravity.google/) with AI assistance from:
 - **Gemini 3 Pro (High)** - Primary development
 - **Claude Sonnet 4.5** - Additional development when Gemini tokens ran out 😊
 
