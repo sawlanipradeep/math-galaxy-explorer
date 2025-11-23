@@ -2,6 +2,21 @@
 
 An interactive, space-themed math learning game designed for 6th grade students, aligned with the **Big Ideas Math Advanced 1** curriculum.
 
+## Screenshots
+
+### Galaxy Map - Chapter Selection
+![Galaxy Map](screenshots/galaxy-map.png)
+*Choose from 10 chapters covering all major 6th grade math topics*
+
+### Interactive Learning - Explanation Screen
+![Explanation Screen](screenshots/explanation-screen.png)
+*Each chapter includes visual aids, embedded videos, and audio explanations*
+
+### Engaging Gameplay
+![Gameplay](screenshots/gameplay.png)
+*Real-time feedback, scoring system, and progressive difficulty*
+
+
 ## Features
 
 ### 📚 Comprehensive Curriculum
